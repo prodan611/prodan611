@@ -1,0 +1,6 @@
+{
+  "name": "NyumbaKenya Real Estate",
+  "description": "Kenya's full-stack rental property platform with verified listings, interactive map, agent live chat, and secure M-PESA lease payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
